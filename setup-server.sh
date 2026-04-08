@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # Laravel 서버 환경 자동 설정 스크립트
-PROJECT_NAME="homenew"
-APP_URL="https://homenew.hk-test.co.kr"
+PROJECT_NAME="intranet"
+APP_URL="https://intranet.hk-test.co.kr"
 
 # ============================================
 # 공통 함수
@@ -130,7 +130,7 @@ if ! grep -q "^DB_USERNAME=" .env || grep -q "^DB_USERNAME=sail" .env; then
 fi
 
 if ! grep -q "^DB_PASSWORD=" .env || grep -q "^DB_PASSWORD=password" .env; then
-    sed -i "s/DB_PASSWORD=password/DB_PASSWORD=homenew@1234/" .env
+    sed -i "s/DB_PASSWORD=password/DB_PASSWORD=intranet@1234/" .env
 fi
 
 # 3. 권한 설정
